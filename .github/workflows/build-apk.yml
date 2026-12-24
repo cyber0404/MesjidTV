@@ -1,0 +1,41 @@
+name: Build MasjidKU TV APK - Cyber004
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v3
+      - name: Build debug APK
+        run: ./gradlew assembleDebug --stacktrace
+      - name: Verify no AliJaya inside APK
+        run: |
+          APK=$(find app/build/outputs/apk/debug -name '*.apk' | head -1)
+          echo "APK: $APK"
+          mkdir -p /tmp/apk-check && cd /tmp/apk-check && unzip -q "$GITHUB_WORKSPACE/$APK"
+          if grep -R -i -a 'alijaya\|ali jaya\|alijayanet' . ; then
+            echo "ERROR: AliJaya found inside APK"
+            exit 1
+          fi
+          echo "OK: no AliJaya inside APK"
+      - name: Rename APK
+        run: |
+          APK=$(find app/build/outputs/apk/debug -name '*.apk' | head -1)
+          cp "$APK" "MasjidKU-TV-v1.0.14-Cyber004.apk"
+          sha256sum "MasjidKU-TV-v1.0.14-Cyber004.apk"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MasjidKU-TV-v1.0.14-Cyber004
+          path: MasjidKU-TV-v1.0.14-Cyber004.apk
