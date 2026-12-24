@@ -3,7 +3,7 @@
 **Terakhir Diperbarui:** 30 Agustus 2026  
 **Aplikasi:** MasjidKU TV  
 **Pengembang:** Cyber004  
-**Kontak:** https://github.com/cyber0404/MasjidKU  
+**Kontak:** https://github.com/cyber0404/MesjidTV  
 
 ---
 
@@ -71,7 +71,7 @@ Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu jika terdapat p
 
 ## 8. Kontak Kami
 Jika Anda memiliki pertanyaan, saran, atau kendala terkait privasi aplikasi MasjidKU TV, silakan hubungi tim kami melalui:
-- **GitHub:** https://github.com/cyber0404/MasjidKU
+- **GitHub:** https://github.com/cyber0404/MesjidTV
 
 ---
 
@@ -93,4 +93,4 @@ MasjidKU TV respects the privacy of all users and mosque congregations. This app
    - `WAKE_LOCK`: To maintain the display active during mosque operating hours.
 5. **No Third-Party Advertising or Tracking**: MasjidKU TV contains zero ads, zero analytics trackers, and zero behavioral monitoring tools.
 
-For any inquiries, please contact us via **https://github.com/cyber0404/MasjidKU**.
+For any inquiries, please contact us via **https://github.com/cyber0404/MesjidTV**.

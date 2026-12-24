@@ -194,7 +194,7 @@ Jika font terlalu besar, 4 cards tidak akan muat di panel kanan.
 ### Method 1: Reinstall
 ```bash
 # Uninstall v1.0
-adb uninstall com.example.masjidkutv
+adb uninstall com.cyber004.masjidkutv.masjidkutv
 
 # Install v1.1
 adb install MasjidKU-TV_v1.1_FIXED_20260827_150202.apk

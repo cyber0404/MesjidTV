@@ -221,7 +221,7 @@ MasjidKU-TV/
 
 1. **Clone repositori**:
    ```bash
-   git clone https://github.com/cyber0404/MasjidKU.git
+   git clone https://github.com/cyber0404/MesjidTV.git
    cd MasjidKU
    ```
 
