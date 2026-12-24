@@ -22,7 +22,9 @@ jobs:
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           ls "$ANDROID_HOME/platforms" || true
       - name: Build debug APK
-        run: ./gradlew assembleDebug --stacktrace
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace
       - name: Verify no AliJaya inside APK
         run: |
           APK=$(find app/build/outputs/apk/debug -name '*.apk' | head -1)
